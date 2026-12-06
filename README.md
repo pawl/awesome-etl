@@ -77,6 +77,7 @@ Open source tools are strongly preferred. Proprietary or restrictively licensed 
 - [Alteryx](http://www.alteryx.com/) - "combines data preparation, data blending, and analytics — predictive, statistical, and spatial — in a visual workflow designer."
 - [AWS Batch](https://aws.amazon.com/batch/) - "enables developers, scientists, and engineers to easily and efficiently run hundreds of thousands of batch computing jobs on AWS."
 - [AWS Glue](https://aws.amazon.com/glue/) - "a serverless data integration service that makes it easy for analytics users to discover, prepare, move, and integrate data from multiple sources."
+- [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp) - Open-source Model Context Protocol server for checking live operational status, active incidents, and data pipeline risk across managed cloud data platforms.
 - [Cloud Data Fusion](https://cloud.google.com/data-fusion) - "Fully managed, cloud-native data integration platform."
 - [Fivetran](https://www.fivetran.com/) - "automates data movement from disparate sources into your destination."
 - [Google Dataflow](https://cloud.google.com/products/dataflow) - "Google Cloud Dataflow provides a simple, powerful model for building both batch and streaming parallel data processing pipelines."
