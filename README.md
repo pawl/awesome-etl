@@ -32,6 +32,7 @@ Open source tools are strongly preferred. Proprietary or restrictively licensed 
 
 ## Java
 - [Apache Camel](https://github.com/apache/camel) - "an open source integration framework that empowers you to quickly and easily integrate various systems consuming or producing data."
+- [Scriptella](https://github.com/scriptella/scriptella-etl) - "Scriptella is a lightweight, XML-driven ETL and database migration tool for Java."
 - [Spring Batch](https://spring.io/projects/spring-batch) - "A lightweight, comprehensive batch framework designed to enable the development of robust batch applications that are vital for the daily operations of enterprise systems."
 
 ## Python
